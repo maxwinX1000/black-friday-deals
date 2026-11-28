@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday 2026 deal finder</title>
+<meta name="description" content="33 Black Friday and Cyber Monday deals checked 29 Nov 2026 across Amazon, Best Buy, Target and Walmart, each with its price, usual price, discount and an honest is-it-really-a-deal signal.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Black Friday · Cyber Monday 2026</p>
+    <h1>Bargain Beacon</h1>
+    <p class="tagline">Every deal on this page was found and checked on 29 Nov 2026 — price, usual price, store link and an honest verdict on whether it is really a deal.</p>
+    <div class="stats">
+      <span class="stat">33 deals</span>
+      <span class="stat">4 stores</span>
+      <span class="stat">Up to 68% off</span>
+      <span class="stat">7 new lows</span>
+      <span class="stat">Checked 29 Nov 2026</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <div class="search-row">
+      <input id="searchBox" type="search" placeholder="Search deals — try “AirPods”, “TV” or “Ninja”" aria-label="Search deals">
+      <select id="storeSelect" aria-label="Filter by store"></select>
+      <select id="discountSelect" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <select id="sortSelect" aria-label="Sort deals">
+        <option value="discount">Biggest discount first</option>
+        <option value="signal">Best signal first</option>
+        <option value="savings">Biggest saving first</option>
+        <option value="price-asc">Lowest price first</option>
+        <option value="price-desc">Highest price first</option>
+      </select>
+    </div>
+    <div class="chips" id="categoryRow" role="group" aria-label="Filter by category"></div>
+    <p id="countLine" aria-live="polite"></p>
+  </section>
+
+  <section class="compare" aria-label="Same deal at four stores">
+    <div class="compare-box">
+      <h2>Same deal, four stores — AirPods Pro 3</h2>
+      <p><span class="best">$149 at Amazon, Walmart and Best Buy</span> · $149.99 at Target · usual price $249. Every store agrees: this is the record low, checked 29 Nov 2026 in The Shortcut's Black Friday roundup.</p>
+    </div>
+  </section>
+
+  <section class="grid" id="dealGrid" aria-label="Deals"></section>
+  <p id="emptyNote" hidden>No deals match that search. Try a different word, store or discount.</p>
+</main>
+
+<footer class="foot">
+  <h2>How these deals were checked</h2>
+  <p>Each price was read on 29 Nov 2026 in the deals roundup named on its card (The Shortcut, TradingView / Benzinga, Yahoo Shopping, Popular Science, Tom's Guide, BuzzFeed or beebulletin). The discount is computed from the sale price and the usual price the same source lists, so it always adds up. The store link opens that store's search for the product — the product is the top result there.</p>
+  <h2>Sale windows</h2>
+  <p>Best Buy's doorbusters ended 28 Nov; its Cyber Sunday &amp; Monday sale runs 29–30 Nov. Walmart's and Target's Black Friday sales end 29 Nov. Amazon's Black Friday Week runs through Cyber Monday, 30 Nov. Prices move fast — confirm the price at checkout before you pay.</p>
+  <p>Bargain Beacon is an independent deal finder. It is not affiliated with Amazon, Best Buy, Target or Walmart, and it copies no store's branding.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
